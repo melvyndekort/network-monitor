@@ -10,6 +10,10 @@ terraform {
       source  = "cloudflare/cloudflare"
       version = "~> 5.26"
     }
+    grafana = {
+      source  = "grafana/grafana"
+      version = "~> 4.8"
+    }
   }
 
   backend "s3" {
@@ -50,4 +54,9 @@ provider "aws" {
 
 provider "cloudflare" {
   api_token = data.terraform_remote_state.tf_cloudflare.outputs.api_token_network_monitor
+}
+
+provider "grafana" {
+  url  = data.terraform_remote_state.tf_grafana.outputs.grafana_url
+  auth = data.terraform_remote_state.tf_grafana.outputs.kids_monitor_token
 }
