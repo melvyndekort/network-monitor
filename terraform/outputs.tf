@@ -39,3 +39,8 @@ output "cloudfront_distribution_id" {
   description = "CloudFront distribution ID (for cache invalidation)"
   value       = aws_cloudfront_distribution.ui.id
 }
+
+output "daan_chromebook_dashboard_url" {
+  description = "Grafana Cloud dashboard URL for Daan's Chromebook DNS activity"
+  value       = "${data.terraform_remote_state.tf_grafana.outputs.grafana_url}/d/${grafana_dashboard.daan_chromebook.uid}"
+}
