@@ -3,7 +3,7 @@ name = "network-monitor-api-handler"
 version = "1.0.0"
 requires-python = ">=3.12"
 dependencies = [
-    "boto3>=1.45.5",
+    "boto3>=1.45.8",
 ]
 
 [project.optional-dependencies]
@@ -11,7 +11,7 @@ dev = [
     "pytest>=9.2.0",
     "pytest-cov>=4.1.0",
     "moto>=5.2.7",
-    "pylint>=4.2.0",
+    "pylint>=4.2.1",
 ]
 
 [tool.pylint.format]
