@@ -6,14 +6,14 @@ authors = [{name = "Melvyn de Kort", email = "melvyn@mdekort.nl"}]
 requires-python = ">=3.12"
 dependencies = [
     "librouteros>=4.2.2",
-    "boto3>=1.45.5",
+    "boto3>=1.45.8",
 ]
 
 [project.optional-dependencies]
 dev = [
     "pytest>=9.2.0",
     "pytest-cov>=7.1.0",
-    "pylint>=4.2.0",
+    "pylint>=4.2.1",
     "ruff>=0.17.8",
 ]
 
